@@ -1,0 +1,4 @@
+*.tg-offset
+.tg-offset
+__pycache__/
+*.pyc
